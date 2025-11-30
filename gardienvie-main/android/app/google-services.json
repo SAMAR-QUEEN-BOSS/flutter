@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "804262598119",
+    "firebase_url": "https://gardienvie-sh-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "gardienvie-sh",
+    "storage_bucket": "gardienvie-sh.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804262598119:android:1fe601de6802ab9f6d1942",
+        "android_client_info": {
+          "package_name": "com.example.gardienvie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuMIjclyxvRhWRaQDrBQiBKkZVirV6qqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
